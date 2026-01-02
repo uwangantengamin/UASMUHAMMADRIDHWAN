@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Saya</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-white" href="#home">MyPortfolio</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#media">Media</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section id="home" class="hero">
+    <div class="container hero-content">
+        <img src="iwan2.jpeg" alt="Foto Profil" class="profile-img">
+        <div>
+            <h1>Muhammad Ridhwan</h1>
+            <p>
+                Hai! Saya Muhammad Ridhwan<br>
+            Saya Mahasiswa Sistem Informasi Semester 1<br>
+            Kelas 01SIFP008,<br>
+            Saya suka belajar hal baru dan berusaha memberikan dampak positif <br>
+            </p>
+            <a href="#portfolio" class="btn btn-secondary mt-2">Lihat Karya</a>
+        </div>
+    </div>
+</section>
+
+<section id="portfolio" class="section bg-light">
+    <div class="container">
+        <h2 class="section-title">Portfolio</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <img src="uwanfllor1.jpeg" class="img-fluid rounded">
+                <h5 class="mt-2">Project 1</h5>
+                <p>Halaman Website Untuk Menghitung Total Usia</p>
+            </div>
+            <div class="col-md-4">
+                <img src="uwanfllor2.jpeg" class="img-fluid rounded">
+                <h5 class="mt-2">Project 2</h5>
+                <p>Membuat Mockup Web News</p>
+            </div>
+            <div class="col-md-4">
+                <img src="uwanfllor3.jpeg" class="img-fluid rounded">
+                <h5 class="mt-2">Project 3</h5>
+                <p>Halaman Website Untuk Menghitung Total Belanja</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="media" class="section">
+    <div class="container">
+        <h2 class="section-title">Media</h2>
+
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-md-4">
+                <div class="media-card text-center">
+                    <h5>📷 Gambar</h5>
+                    <img src="uwanfllor5.jpeg" class="media-frame">
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="media-card text-center">
+                    <h5>🎧 Audio</h5>
+                    <audio controls class="w-100 mt-3">
+                        <source src="uwanfllor8.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="media-card text-center">
+                    <h5>🎥 Video</h5>
+                    <video controls class="media-frame">
+                        <source src="iwan3.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="section bg-light">
+    <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="row text-center">
+            <div class="col-md-3 skill-box">HTML</div>
+            <div class="col-md-3 skill-box">CSS</div>
+            <div class="col-md-3 skill-box">Bootstrap</div>
+            <div class="col-md-3 skill-box">JavaScript</div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section contact">
+    <div class="container">
+        <h2 class="section-title text-white">Contact</h2>
+
+        <form class="contact-form">
+            <input type="text" placeholder="Nama">
+            <input type="email" placeholder="Email">
+            <textarea rows="4" placeholder="Pesan"></textarea>
+            <button type="submit">Kirim</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Muhammad Ridhwan</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
